@@ -94,14 +94,6 @@ Store ScratchMemory data as user layout settings for the operating player.
 
 Load user layout settings for the operating player to ScratchMemory.
 
-#### 0x12: Get Layout Setting
-|Byte|Description|
-|-|-|
-|Response 1|0|
-|Response 2|0|
-|Response 3|0|
-|Response 4|Command ^ Response 1 ^ Response 2 ^ Response3|
-
 ### Transaction Commands
 Transaction Commands will be followed by data bytes.
 
