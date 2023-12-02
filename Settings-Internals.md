@@ -11,6 +11,7 @@
 
 ### mode
 Default operation mode.
+
 |value|Name|Description|
 |-|-|
 |0|Normal|ATARI 2B, or CPSF compatible 6B|
