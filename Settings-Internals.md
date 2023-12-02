@@ -53,6 +53,11 @@ Following assignment is an example for a PS controller, and actual assignment ma
 
 ### map1 / map2
 |bit||7|6|5|4|3|2|1|0|
-|:-:|-|-|-|-|-|-|-|-|-|
+|-|-|-|-|-|-|-|-|-|-|
 |map1||Start|Select|Up   |Down |Left |Right|Button 1|Button 2|
 |map2||Button 3|Button 4|Button 5|Button 6|Button 7|Button 8|  -  |  -  |
+
+### rapid_fire
+|index|description|detailed pattern|
+|-|-|-|
+|0|OFF||
