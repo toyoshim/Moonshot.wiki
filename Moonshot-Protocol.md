@@ -1,4 +1,4 @@
-#Moonshot Protocol used over the extended CyberStick protocol
+# Moonshot Protocol used over the extended CyberStick protocol
 ## Transport Protocol
 |Cycle\Description|To Device   |To Host 3    |To Host 2    |To Host 1    |To Host 0    |
 |-----------------|------------|-------------|-------------|-------------|-------------|
@@ -64,6 +64,44 @@ Response 4 is used as a check sum. It should be calculated as `Response 4 = Comm
 |Response 3|Analog 6|
 |Response 4|Command ^ Response 1 ^ Response 2 ^ Response3|
 
+#### 0x10: Store Operating Player
+|Byte|Description|
+|-|-|
+|Response 1|Operating Player|
+|Response 2|0|
+|Response 3|0|
+|Response 4|Command ^ Response 1 ^ Response 2 ^ Response3|
+
+Change operating player to ScratchMemory[0].
+
+#### 0x11: Store Layout Settings
+|Byte|Description|
+|-|-|
+|Response 1|0|
+|Response 2|0|
+|Response 3|0|
+|Response 4|Command ^ Response 1 ^ Response 2 ^ Response3|
+
+Store ScratchMemory data as user layout settings for the operating player.
+
+#### 0x12: Load Layout Settings
+|Byte|Description|
+|-|-|
+|Response 1|0|
+|Response 2|0|
+|Response 3|0|
+|Response 4|Command ^ Response 1 ^ Response 2 ^ Response3|
+
+Load user layout settings for the operating player to ScratchMemory.
+
+#### 0x12: Get Layout Setting
+|Byte|Description|
+|-|-|
+|Response 1|0|
+|Response 2|0|
+|Response 3|0|
+|Response 4|Command ^ Response 1 ^ Response 2 ^ Response3|
+
 ### Transaction Commands
 Transaction Commands will be followed by data bytes.
 
@@ -83,15 +121,21 @@ Response for the data uses a different check sum so that each end would not be c
 |Response 3|Data|
 |Response 4|Response 1 ^ Response 2 ^ Response3 (== Data)|
 
-#### 0x80: Set Transfer Space
+#### 0xf0: Set Transfer Space
 |Value|Description|
 |-|-|
-|0|256B Scratch Memory|
+|0|256B ScratchMemory|
 
-#### 0x81: Set Transfer Address
-#### 0x82: Set Transfer High Address
-#### 0x83: Set Transfer Length
-#### 0x84: Transfer
+#### 0xf1: Set Transfer Address
+#### 0xf2: Set Transfer High Address
+#### 0xf3: Set Transfer Length
+#### 0xf4: Transfer to Device
 Multiple data cycles follow.
 The first data cycle should be `~0x84` to ensure the command request.
 Actual data will follow in the size that is specified via `Set Transfer Length`.
+
+#### 0xf5: Transfer to Host
+The command should be followed by `~0x85` to ensure the command request.
+In the response, an additional check sum byte will follow.
+As upstream data transmission is done per 4B units, remaining bytes will be full-filled with padding 0 so that the total length is aligned with 4.
+Check sum byte is the XOR result of all transferred data that followed after the `~0x85`.
