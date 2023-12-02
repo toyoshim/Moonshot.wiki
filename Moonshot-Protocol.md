@@ -127,11 +127,11 @@ Response for the data uses a different check sum so that each end would not be c
 
 #### 0xf4: Transfer to Device
 Multiple data cycles follow.
-The first data cycle should be `~0x84` to ensure the command request.
+The first data cycle should be `~0xf4` to ensure the command request.
 Actual data will follow in the size that is specified via `Set Transfer Length`.
 
 #### 0xf5: Transfer to Host
-The command should be followed by `~0x85` to ensure the command request.
+The command should be followed by `~0xf5` to ensure the command request.
 In the response, an additional check sum byte will follow.
 As upstream data transmission is done per 4B units, remaining bytes will be full-filled with padding 0 so that the total length is aligned with 4.
-Check sum byte is the XOR result of all transferred data that followed after the `~0x85`.
+Check sum byte is the XOR result of all transferred data that followed after the `~0xf5`.
