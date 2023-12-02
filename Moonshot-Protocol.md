@@ -77,7 +77,7 @@ Change operating player to ScratchMemory[0].
 #### 0x11: Store Layout Settings
 |Byte|Description|
 |-|-|
-|Response 1|0|
+|Response 1|Stored Size|
 |Response 2|0|
 |Response 3|0|
 |Response 4|Command ^ Response 1 ^ Response 2 ^ Response3|
