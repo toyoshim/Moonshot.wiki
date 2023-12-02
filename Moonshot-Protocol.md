@@ -1,4 +1,4 @@
-# Moonshot Protocol used over the extended CyberStick protocol
+# The Protocol used over the extended CyberStick protocol
 ## Transport Protocol
 |Cycle\Description|To Device   |To Host 3    |To Host 2    |To Host 1    |To Host 0    |
 |-----------------|------------|-------------|-------------|-------------|-------------|
