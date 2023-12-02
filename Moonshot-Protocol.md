@@ -119,9 +119,40 @@ Response for the data uses a different check sum so that each end would not be c
 |-|-|
 |0|256B ScratchMemory|
 
+|Byte|Description|
+|-|-|
+|Response 1|Space|
+|Response 2|Address|
+|Response 3|High Address|
+|Response 4|Command ^ Response 1 ^ Response 2 ^ Response3|
+
 #### 0xf1: Set Transfer Address
+
+|Byte|Description|
+|-|-|
+|Response 1|Space|
+|Response 2|Address|
+|Response 3|High Address|
+|Response 4|Command ^ Response 1 ^ Response 2 ^ Response3|
+
 #### 0xf2: Set Transfer High Address
+
+|Byte|Description|
+|-|-|
+|Response 1|Space|
+|Response 2|Address|
+|Response 3|High Address|
+|Response 4|Command ^ Response 1 ^ Response 2 ^ Response3|
+
 #### 0xf3: Set Transfer Length
+
+|Byte|Description|
+|-|-|
+|Response 1|Length|
+|Response 2|0|
+|Response 3|0|
+|Response 4|Command ^ Response 1 ^ Response 2 ^ Response3|
+
 #### 0xf4: Transfer to Device
 Multiple data cycles follow.
 The first data cycle should be `~0x84` to ensure the command request.
