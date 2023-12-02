@@ -38,7 +38,7 @@ Response 4 is used as a check sum. It should be calculated as `Response 4 = Comm
 |Response 1|Major Version|
 |Response 2|Minor Version|
 |Response 3|Match Version|
-|Response 4|0x00 ^ Response 1 ^ Response 2 ^ Response3]|
+|Response 4|Command ^ Response 1 ^ Response 2 ^ Response3|
 
 #### 0x01: Get Raw Digital
 |Byte|Description|
@@ -46,4 +46,50 @@ Response 4 is used as a check sum. It should be calculated as `Response 4 = Comm
 |Response 1|Up/Down/Left/Right/B1/B2/B3/B4|
 |Response 2|B5/B6/B7/B8/B9/B10/B11/B12|
 |Response 3|0|
-|Response 4|0x00 ^ Response 1 ^ Response 2 ^ Response3]|
+|Response 4|Command ^ Response 1 ^ Response 2 ^ Response3|
+
+#### 0x02: Get Raw Analog 1-3
+|Byte|Description|
+|-|-|
+|Response 1|Analog 1|
+|Response 2|Analog 2|
+|Response 3|Analog 3|
+|Response 4|Command ^ Response 1 ^ Response 2 ^ Response3|
+
+#### 0x03: Get Raw Analog 4-6
+|Byte|Description|
+|-|-|
+|Response 1|Analog 4|
+|Response 2|Analog 5|
+|Response 3|Analog 6|
+|Response 4|Command ^ Response 1 ^ Response 2 ^ Response3|
+
+### Transaction Commands
+Transaction Commands will be followed by data bytes.
+
+Response for the command repeats the command to ensure the command is correctly received.
+|Byte|Description|
+|-|-|
+|Response 1|Command|
+|Response 2|Command|
+|Response 3|Command|
+|Response 4|Command ^ Response 1 ^ Response 2 ^ Response3 (== 0)|
+
+Response for the data uses a different check sum so that each end would not be confused on command and data.
+|Byte|Description|
+|-|-|
+|Response 1|Data|
+|Response 2|Data|
+|Response 3|Data|
+|Response 4|Response 1 ^ Response 2 ^ Response3 (== Data)|
+
+#### 0x80: Set Space
+|Value|Description|
+|-|-|
+|0|256B Scratch Memory|
+
+#### 0x81: Set Address
+#### 0x82: Set High Address
+#### 0x83: Set Length
+#### 0x84: Transfer
+#### 0x85: Commit
