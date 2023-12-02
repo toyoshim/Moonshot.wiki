@@ -30,6 +30,7 @@ Default operation mode.
   uint8_t analog_map[6];
 ```
 
+### digital_map
 Each player can handle 16 digital inputs for each.
 Following assignment is an example for a PS controller, and actual assignment may depend on each controller.
 |Index|Assignment|
@@ -69,6 +70,7 @@ Following assignment is an example for a PS controller, and actual assignment ma
 |6|8.6/s|***----|
 |7|7.5/s|****----|
 
+### analog_map
 Each player can handle 6 analog inputs for each.
 Following assignment is an example for a PS controller, and actual assignment may depend on each controller.
 |Index|Assignment|
@@ -80,9 +82,8 @@ Following assignment is an example for a PS controller, and actual assignment ma
 |4|LT|
 |5|RT|
 
-### analog_map
 |value|target|description|
-|-|-|
+|-|-|-|
 |0|X axis|Right Stick (X axis) in CyberStick|
 |1|Y axis|Right Stick (Y axis) in CyberStick|
 |2|Reserved|Not used in CyberStick, but set in the reserved Left X axis place in the protocol|
