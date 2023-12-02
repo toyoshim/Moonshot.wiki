@@ -83,13 +83,15 @@ Response for the data uses a different check sum so that each end would not be c
 |Response 3|Data|
 |Response 4|Response 1 ^ Response 2 ^ Response3 (== Data)|
 
-#### 0x80: Set Space
+#### 0x80: Set Transfer Space
 |Value|Description|
 |-|-|
 |0|256B Scratch Memory|
 
-#### 0x81: Set Address
-#### 0x82: Set High Address
-#### 0x83: Set Length
+#### 0x81: Set Transfer Address
+#### 0x82: Set Transfer High Address
+#### 0x83: Set Transfer Length
 #### 0x84: Transfer
-#### 0x85: Commit
+Multiple data cycles follow.
+The first data cycle should be `~0x84` to ensure the command request.
+Actual data will follow in the size that is specified via `Set Transfer Length`.
