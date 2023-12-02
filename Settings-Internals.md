@@ -15,7 +15,7 @@ Default operation mode.
 |value|Name|Description|
 |-|-|-|
 |0|Normal|ATARI 2B, or CPSF compatible 6B|
-|1|Extended Cyber Stick|Cyber Stick compatible, with extended Moonshot bi-directional protocol|
+|1|Extended Cyber|Cyber Stick compatible, with extended Moonshot bi-directional protocol|
 |2|MD 6B|Mega Drive compatible 6B|
 
 ## Map Structure
