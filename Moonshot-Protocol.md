@@ -1,6 +1,5 @@
 #Moonshot Protocol used over the extended CyberStick protocol
-## Command Format
-### Basic Format
+## Protocol
 |Cycle\Description|To Device   |To Host 3    |To Host 2    |To Host 1    |To Host 0    |
 |-----------------|------------|-------------|-------------|-------------|-------------|
 |L0 Cycle         |H           |Button A/A'  |Button B/B'  |Button C     |Button D     |
@@ -23,3 +22,11 @@
 |H8 extended Cycle|Command 2[2]|Response 3[3]|Response 3[2]|Response 3[1]|Response 3[0]|
 |L9 extended Cycle|Command 2[1]|Response 4[7]|Response 4[6]|Response 4[5]|Response 4[4]|
 |H9 extended Cycle|Command 2[0]|Response 4[3]|Response 4[2]|Response 4[1]|Response 4[0]|
+
+Command can continue until the terminal command (0xFF) is sent.
+The first command is sent behind the original CyberStick protocol, and the next command could be sent behind the current response in the extended cycles.
+
+## Commands
+### Basic Response
+Response 1, 2, and 3 are used for each command response.
+Response 4 is used as a check sum. It should be calculated as `Response 4 = Command ^ Response 1 ^ Response 2 ^ Response 3`.
