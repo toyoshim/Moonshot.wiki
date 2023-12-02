@@ -32,4 +32,10 @@ Response 1, 2, and 3 are used for each command response.
 Response 4 is used as a check sum. It should be calculated as `Response 4 = Command ^ Response 1 ^ Response 2 ^ Response 3`.
 
 ### Commands
-#### 0x00
+#### 0x00: Get Version
+|Byte|Description|
+|-|-|
+|Response 1|Major Version|
+|Response 2|Minor Version|
+|Response 3|Match Version|
+|Response 4|0x00 ^ Response 1 ^ Response 2 ^ Response3]|
