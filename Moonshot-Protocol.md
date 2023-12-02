@@ -87,7 +87,7 @@ Store ScratchMemory data as user layout settings for the operating player.
 #### 0x12: Load Layout Settings
 |Byte|Description|
 |-|-|
-|Response 1|0|
+|Response 1|Length|
 |Response 2|0|
 |Response 3|0|
 |Response 4|Command ^ Response 1 ^ Response 2 ^ Response3|
