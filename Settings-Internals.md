@@ -58,7 +58,7 @@ Following assignment is an example for a PS controller, and actual assignment ma
 |map2||Button 3|Button 4|Button 5|Button 6|Button 7|Button 8|  -  |  -  |
 
 ### rapid_fire
-|index|description|detailed pattern|
+|value|description|detailed pattern|
 |-|-|-|
 |0|OFF|*|
 |1|30/s|*-|
@@ -79,3 +79,10 @@ Following assignment is an example for a PS controller, and actual assignment ma
 |3|RY|
 |4|LT|
 |5|RT|
+
+### analog_map
+|value|target|description|
+|0|X axis|Right Stick (X axis) in CyberStick|
+|1|Y axis|Right Stick (Y axis) in CyberStick|
+|2|Reserved|Not used in CyberStick, but set in the reserved Left X axis place in the protocol|
+|3|Throttle|Left Throttle (Y axis) in CyberStick|
