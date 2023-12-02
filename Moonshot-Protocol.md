@@ -1,10 +1,25 @@
 #Moonshot Protocol used over the extended CyberStick protocol
 ## Command Format
 ### Basic Format
-|Direction| L0 Cycle  | H0      | L1      | H1      | L2        | H2        |
-|---------|:---------:|:-------:|:-------:|:-------:|:---------:|:---------:|
-|To Device|H          |L        |H        |L        |Command[7] |Command[6] |
-|To Host 3|Button A|A'|Button E1|Y Axis[7]|X Axis[7]|Throttle[7]|Reserved[7]|
-|To Host 2|Button B|B'|Button E2|Y Axis[6]|X Axis[6]|Throttle[7]|Reserved[7]|
-|To Host 1|Button C   |Button F |Y Axis[5]|X Axis[5]|Throttle[7]|Reserved[7]|
-|To Host 0|Button D   |Button G |Y Axis[4]|X Axis[4]|Throttle[7]|Reserved[7]|
+|Cycle\Description|To Device   |To Host 3    |To Host 2    |To Host 1    |To Host 0    |
+|-----------------|------------|-------------|-------------|-------------|-------------|
+|L0 Cycle         |H           |Button A/A'  |Button B/B'  |Button C     |Button D     |
+|H0 Cycle         |L           |Button E1    |Button E2    |Button F     |Button G     |
+|L1 Cycle         |H           |Y Axis[7]    |Y Axis[6]    |Y Axis[5]    |Y Axis[4]    |
+|H1 Cycle         |L           |X Axis[7]    |X Axis[6]    |X Axis[5]    |X Axis[4]    |
+|L2 Cycle         |Command 1[7]|Throttle[7]  |Throttle[6]  |Throttle[5]  |Throttle[4]  |
+|H2 Cycle         |Command 1[6]|Reserved[7]  |Reserved[6]  |Reserved[5]  |Reserved[4]  |
+|L3 Cycle         |Command 1[5]|Y Axis[3]    |Y Axis[2]    |Y Axis[1]    |Y Axis[0]    |
+|H3 Cycle         |Command 1[4]|X Axis[3]    |X Axis[2]    |X Axis[1]    |X Axis[0]    |
+|L4 Cycle         |Command 1[3]|Throttle[3]  |Throttle[2]  |Throttle[1]  |Throttle[0]  |
+|H4 Cycle         |Command 1[2]|Reserved[3]  |Reserved[2]  |Reserved[1]  |Reserved[0]  |
+|L5 Cycle         |Command 1[1]|Button A     |Button B     |Button A'    |Button B'    |
+|H5 Cycle         |Command 1[0]|H            |H            |H            |H            |
+|L6 extended Cycle|Command 2[7]|Response 1[7]|Response 1[6]|Response 1[5]|Response 1[4]|
+|H6 extended Cycle|Command 2[6]|Response 1[3]|Response 1[2]|Response 1[1]|Response 1[0]|
+|L7 extended Cycle|Command 2[5]|Response 2[7]|Response 2[6]|Response 2[5]|Response 2[4]|
+|H7 extended Cycle|Command 2[4]|Response 2[3]|Response 2[2]|Response 2[1]|Response 2[0]|
+|L8 extended Cycle|Command 2[3]|Response 3[7]|Response 3[6]|Response 3[5]|Response 3[4]|
+|H8 extended Cycle|Command 2[2]|Response 3[3]|Response 3[2]|Response 3[1]|Response 3[0]|
+|L9 extended Cycle|Command 2[1]|Response 4[7]|Response 4[6]|Response 4[5]|Response 4[4]|
+|H9 extended Cycle|Command 2[0]|Response 4[3]|Response 4[2]|Response 4[1]|Response 4[0]|
