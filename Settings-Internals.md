@@ -52,7 +52,7 @@ Following assignment is an example for a PS controller, and actual assignment ma
 |15|R3|
 
 ### map1 / map2
-|bit| |7|6|5|4|3|2|1|0|
+|bit||7|6|5|4|3|2|1|0|
 |:-:|-|-|-|-|-|-|-|-|-|
-|map1| |Start|Select|Up   |Down |Left |Right|Btn 1|Btn 2|
-|map2| |Btn 3|Btn 4|Btn 5|Btn 6|Btn 7|Btn 8|  -  |  -  |
+|map1||Start|Select|Up   |Down |Left |Right|Btn 1|Btn 2|
+|map2||Btn 3|Btn 4|Btn 5|Btn 6|Btn 7|Btn 8|  -  |  -  |
