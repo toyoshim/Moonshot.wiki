@@ -4,7 +4,8 @@
 ```c
   uint8_t magic[4];  // { 'M', 'S', '6', '8' }
   uint8_t version;   // 1
-  uint8_t padding[3];
+  uint8_t mode;      // 0
+  uint8_t padding[2];
   struct map[2];     // for P1 and P2
 ```
 
