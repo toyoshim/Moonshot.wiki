@@ -51,11 +51,8 @@ Following assignment is an example for a PS controller, and actual assignment ma
 |14|L3|
 |15|R3|
 
-+-------------+-----+-----+-----+-----+-----+-----+-----+-----+
-| Byte Offset |  7  |  6  |  5  |  4  |  3  |  2  |  1  |  0  |
-+-------------+-----+-----+-----+-----+-----+-----+-----+-----+
-|     +0 (1P) |Start|Srvc |Up   |Down |Left |Right|Btn 1|Btn 2|
-|     +1 (1P) |Btn 3|Btn 4|Btn 5|Btn 6|Btn 7|Btn 8|  -  |  -  |
-|     +2 (2P) |Start|Srvc |Up   |Down |Left |Right|Btn 1|Btn 2|
-|     +3 (2P) |Btn 3|Btn 4|Btn 5|Btn 6|Btn 7|Btn 8|  -  |  -  |
-+-------------+-----+-----+-----+-----+-----+-----+-----+-----+
+### map1 / map2
+|bit|7|6|5|4|3|2|1|0|
+|:-:|-|-|-|-|-|-|-|-|
+|map1|Start|Srvc |Up   |Down |Left |Right|Btn 1|Btn 2|
+|map2|Btn 3|Btn 4|Btn 5|Btn 6|Btn 7|Btn 8|  -  |  -  |
