@@ -60,14 +60,14 @@ Following assignment is an example for a PS controller, and actual assignment ma
 ### rapid_fire
 |index|description|detailed pattern|
 |-|-|-|
-|0|OFF|********|
-|1|30/s|*_*_*_*_|
-|2|20/s|*__*__|
-|3|15/s|**__**__|
-|4|12/s|**___|
-|5|10/s|***___|
-|6|8.6/s|***____|
-|7|7.5/s|****____|
+|0|OFF|*|
+|1|30/s|*-|
+|2|20/s|*--|
+|3|15/s|**--|
+|4|12/s|**---|
+|5|10/s|***---|
+|6|8.6/s|***----|
+|7|7.5/s|****----|
 
 Each player can handle 6 analog inputs for each.
 Following assignment is an example for a PS controller, and actual assignment may depend on each controller.
