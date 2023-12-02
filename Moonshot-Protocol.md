@@ -31,7 +31,7 @@ The first command is sent behind the original CyberStick protocol, and the next 
 Response 1, 2, and 3 are used for each command response.
 Response 4 is used as a check sum. It should be calculated as `Response 4 = Command ^ Response 1 ^ Response 2 ^ Response 3`.
 
-### Commands
+### Quick Commands
 #### 0x00: Get Version
 |Byte|Description|
 |-|-|
@@ -64,6 +64,7 @@ Response 4 is used as a check sum. It should be calculated as `Response 4 = Comm
 |Response 3|Analog 6|
 |Response 4|Command ^ Response 1 ^ Response 2 ^ Response3|
 
+### Operation Commands
 #### 0x10: Store Operating Player
 |Byte|Description|
 |-|-|
