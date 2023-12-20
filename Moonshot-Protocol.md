@@ -96,6 +96,16 @@ This doesn't commit the layout into the permanent flash storage, but just keep i
 
 Load user layout settings for the operating player to ScratchMemory.
 
+#### 0x13: Store Operating Mode
+|Byte|Description|
+|-|-|
+|Response 1|Mode|
+|Response 2|0|
+|Response 3|0|
+|Response 4|Command ^ Response 1 ^ Response 2 ^ Response3|
+
+Change operating mode to ScratchMemory[0].
+
 ### Transaction Commands
 Transaction Commands will be followed by data bytes.
 
