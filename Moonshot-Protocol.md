@@ -64,6 +64,14 @@ Response 4 is used as a check sum. It should be calculated as `Response 4 = Comm
 |Response 3|Analog 6|
 |Response 4|Command ^ Response 1 ^ Response 2 ^ Response3|
 
+#### 0x04: Commit Layout Setting
+|Byte|Description|
+|-|-|
+|Response 1|Committed Size|
+|Response 2|0|
+|Response 3|0|
+|Response 4|Command ^ Response 1 ^ Response 2 ^ Response3|
+
 ### Indirect Commands
 #### 0x10: Store Operating Player
 |Byte|Description|
