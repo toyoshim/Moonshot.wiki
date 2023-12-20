@@ -84,6 +84,7 @@ Change operating player to ScratchMemory[0].
 |Response 4|Command ^ Response 1 ^ Response 2 ^ Response3|
 
 Store ScratchMemory data as user layout settings for the operating player.
+This doesn't commit the layout into the permanent flash storage, but just keep it while the device is powered on.
 
 #### 0x12: Load Layout Settings
 |Byte|Description|
