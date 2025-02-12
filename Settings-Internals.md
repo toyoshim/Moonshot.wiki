@@ -88,7 +88,8 @@ Following assignment is an example for a PS controller, and actual assignment ma
 |1|Y axis|Right Stick (Y axis) in CyberStick|
 |2|Reserved|Not used in CyberStick, but set in the reserved Left X axis place in the protocol|
 |3|Throttle|Left Throttle (Y axis) in CyberStick|
-|4|X axis (reversed)|Right Stick (X axis) revesed polarity in CyberStick|
-|5|Y axis (reversed)|Right Stick (Y axis) revesed polarity  in CyberStick|
-|6|Reserved (reversed)|Not used in CyberStick, but set in the reserved Left X axis place as reversed in the protocol|
-|7|Throttle (reversed)|Left Throttle (Y axis) revesed polarity in CyberStick|
+|4(*1)|X axis (reversed)|Right Stick (X axis) revesed polarity in CyberStick|
+|5(*1)|Y axis (reversed)|Right Stick (Y axis) revesed polarity  in CyberStick|
+|6(*1)|Reserved (reversed)|Not used in CyberStick, but set in the reserved Left X axis place as reversed in the protocol|
+|7(*1)|Throttle (reversed)|Left Throttle (Y axis) revesed polarity in CyberStick|
+(*1) Supported from 1.02.0
